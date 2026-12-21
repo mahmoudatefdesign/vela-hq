@@ -1,0 +1,33 @@
+{
+  "name": "Vela",
+  "short_name": "Vela",
+  "description": "Vela — شاشة واحدة لكل شغلك: أنت فين النهاردة، إيه المتأخر، وإيه اللي مستني رد منك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./hq.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06060c",
+  "theme_color": "#06060c",
+  "icons": [
+    {
+      "src": "icons/icon-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

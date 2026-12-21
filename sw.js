@@ -1,5 +1,5 @@
 /* Vela service worker — shell cache, network-first */
-var CACHE = "vela-shell-v65";
+var CACHE = "vela-shell-v66";
 var ASSETS = [
   "./", "./index.html", "./assets/app.css", "./assets/app.js", "./assets/data.js",
   "./manifest.webmanifest", "./hq.html", "./assets/hq/hq.css", "./assets/hq/app.js", "./assets/hq/office.js", "./assets/three.module.min.js", "./icons/icon-192-v2.png", "./icons/icon-512-v2.png",

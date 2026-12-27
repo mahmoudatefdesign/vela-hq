@@ -559,7 +559,7 @@
     c.style.setProperty("--accent-line", acc0[2]);
     var numNode = el("div", "n", "0");
     c.appendChild(numNode);
-    countUp(numNode, num);
+    if (typeof num === "string" && isNaN(Number(num))) numNode.textContent = num; else countUp(numNode, num);
     c.appendChild(el("div", "l", label));
     if (meta) c.appendChild(el("div", "m", meta));
     return c;
